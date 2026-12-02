@@ -1,0 +1,7 @@
+flask
+spyne
+faker
+lxml
+flask-sqlalchemy
+requests
+schedule
